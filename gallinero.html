@@ -84,13 +84,23 @@ const GALLINERO = {
     { texto: "Volver a Tejidos Universales y más", url: "https://tejidosuniversales.base44.app" }
   ],
 
+  redes: [
+    { nombre: "YouTube", url: "https://www.youtube.com/@tejidosuniversales8228" },
+    { nombre: "Facebook", url: "https://www.facebook.com/share/1DrqZeqruh/" },
+    { nombre: "Instagram del gallinero", url: "https://www.instagram.com/tejidosuniversaless" },
+    { nombre: "Instagram de entrevistas", url: "https://www.instagram.com/tegidosunibersalesyentrevistas" },
+    { nombre: "Telegram", url: "https://t.me/tejidosuniversales8228" },
+    { nombre: "TikTok", url: "https://www.tiktok.com/@tejidosuniversales8228" },
+    { nombre: "Twitch", url: "https://www.twitch.tv/tejidosuniversales8228" }
+  ],
+
   pie: "Con sensación de abrazo 🐓"
 };
 </script>
 
 <style>
   :root {
-    --canvas: #FDFBFA;
+    --canvas: #F5EEE2;
     --ink: #2D332F;
     --ink-soft: #4E5851;
     --orchard: #5B7C5F;
@@ -98,8 +108,8 @@ const GALLINERO = {
     --orchard-tint: #EBF1E7;
     --soil: #BC8A5F;
     --soil-ink: #8A5730;
-    --crema: #FFF9F0;
-    --borde: #E5E0D8;
+    --crema: #FFFCF5;
+    --borde: #E6DDCB;
     --sombra: 0 24px 48px -32px rgba(45, 51, 47, 0.35);
     --radio: 32px;
   }
@@ -773,6 +783,38 @@ const GALLINERO = {
     background: var(--borde);
   }
 
+  .redes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: clamp(44px, 6vw, 64px);
+  }
+
+  .redes a {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--borde);
+    background: var(--crema);
+    color: var(--orchard-deep);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+  }
+
+  .redes a:hover {
+    background: var(--orchard-tint);
+    transform: translateY(-1px);
+  }
+
+  .redes a:focus-visible {
+    outline: 3px solid var(--soil);
+    outline-offset: 3px;
+  }
+
   /* ---------- Movimiento suave ---------- */
   .reveal {
     opacity: 0;
@@ -812,6 +854,7 @@ const GALLINERO = {
     .reveal { opacity: 1; transform: none; filter: none; transition: none; }
     .latido::after { animation: none; }
     .boton { transition: none; }
+    .redes a { transition: none; }
   }
 </style>
 </head>
@@ -827,6 +870,8 @@ const GALLINERO = {
   <section class="seccion" id="huevos"></section>
   <section class="seccion" id="clueca"></section>
   <section class="seccion acciones" id="acciones" aria-label="Enlaces"></section>
+
+  <nav class="redes reveal" id="redes" aria-label="Redes sociales"></nav>
 </main>
 
 <footer class="pie" id="pie"></footer>
@@ -1017,6 +1062,11 @@ const GALLINERO = {
       icono(indice === 0 ? "youtube" : "volver") +
       '<span>' + enlace.texto + '</span>' +
     '</a>';
+  }).join("");
+
+  /* ---------- Redes ---------- */
+  document.getElementById("redes").innerHTML = GALLINERO.redes.map(function (red) {
+    return '<a href="' + red.url + '" target="_blank" rel="noopener">' + red.nombre + '</a>';
   }).join("");
 
   /* ---------- Pie ---------- */
