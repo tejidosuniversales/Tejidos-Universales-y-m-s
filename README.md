@@ -7,6 +7,9 @@ Un espacio para compartir **cultura, espiritualidad y ciencia**. Entrevistas, hi
 ## 🌐 Página principal
 https://tejidosuniversales.base44.app
 
+## 🐓 El gallinero
+[Cuaderno del gallinero](/gallinero)
+
 ## 📺 Dónde encontrarnos
 - YouTube: https://www.youtube.com/@tejidosuniversales8228
 - Facebook: https://www.facebook.com/share/1DrqZeqruh/
