@@ -19,5 +19,9 @@ https://tejidosuniversales.base44.app
 ## 🎙️ ¿Querés compartir tu historia?
 Si tenés un oficio, una idea o una experiencia para contar, escribinos por cualquiera de nuestras redes. Conversamos con calma, sin apuro.
 
+## 🐓 El gallinero
+
+[Cuaderno del gallinero](/gallinero)
+
 ## 📄 Licencia
 MIT
